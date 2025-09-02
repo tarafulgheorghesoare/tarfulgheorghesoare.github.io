@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>[Numele tău] – Site oficial</title>
+  <style>
+    body { margin:0; font-family: system-ui, sans-serif; line-height:1.6; color:#222; }
+    header {
+      min-height: 80vh;
+      background: linear-gradient(#00000088,#00000088), url('https://picsum.photos/1600/900?blur') center/cover no-repeat;
+      display:flex; flex-direction:column; justify-content:center; align-items:center;
+      text-align:center; color:white; padding:2rem;
+    }
+    header h1 { font-size:clamp(2rem, 6vw, 4rem); margin:0.5em 0; }
+    header p { font-size:1.2rem; max-width:600px; }
+    .btn { display:inline-block; margin-top:1rem; padding:.8rem 1.4rem; border-radius:999px;
+           background:#fff; color:#000; text-decoration:none; font-weight:bold; }
+    main { max-width:900px; margin:2rem auto; padding:0 1rem; }
+    section { margin-bottom:3rem; }
+    h2 { margin-top:0; }
+    footer { text-align:center; padding:2rem; background:#f5f5f5; font-size:.9rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Bun venit, eu sunt [Numele tău]</h1>
+    <p>Aceasta este pagina mea personală unde împărtășesc proiecte, idei și pasiuni.</p>
+    <a href="#proiecte" class="btn">Vezi proiectele</a>
+  </header>
+
+  <main>
+    <section id="proiecte">
+      <h2>Proiecte</h2>
+      <ul>
+        <li><strong>Proiect A</strong> – descriere scurtă <a href="#">[link]</a></li>
+        <li><strong>Proiect B</strong> – descriere scurtă <a href="#">[link]</a></li>
+      </ul>
+    </section>
+
+    <section id="despre">
+      <h2>Despre mine</h2>
+      <p>Scrie aici câteva rânduri despre tine: cine ești, ce îți place să faci, cu ce te ocupi.</p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:contact@domeniul-tau.com">contact@domeniul-tau.com</a></p>
+      <p>LinkedIn / Instagram / alt link social</p>
+    </section>
+  </main>
+
+  <footer>
+    © <span id="year"></span> [Numele tău]. Toate drepturile rezervate.
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
